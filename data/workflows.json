@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T02:43:35.146420+00:00",
+  "updated_at": "2026-12-26T02:33:14.976609+00:00",
   "orchestrator": {
     "version": "4.0",
-    "synced_at": "2026-12-25T02:43:35.146420+00:00",
+    "synced_at": "2026-12-26T02:33:14.976609+00:00",
     "has_pat": true,
     "paused_count": 24,
     "monitored_repos": [
@@ -66,8 +66,8 @@
     },
     "config_version": 1,
     "health_counts": {
-      "ok": 18,
-      "stale_run": 7,
+      "ok": 19,
+      "stale_run": 6,
       "paused_expected": 14,
       "paused_unexpected": 10,
       "failing": 2
@@ -86,6 +86,13 @@
       },
       "cron": "47 9 * * 1-5",
       "runs": [
+        {
+          "run_number": 217,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T16:52:38Z",
+          "html_url": "https://github.com/jinhae8971/crypto-monitor/actions/runs/51817567292"
+        },
         {
           "run_number": 216,
           "conclusion": "success",
@@ -127,13 +134,6 @@
           "status": "completed",
           "created_at": "2026-12-17T16:05:28Z",
           "html_url": "https://github.com/jinhae8971/crypto-monitor/actions/runs/50096051682"
-        },
-        {
-          "run_number": 210,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-16T19:39:38Z",
-          "html_url": "https://github.com/jinhae8971/crypto-monitor/actions/runs/49887104449"
         }
       ],
       "ops": {
@@ -158,8 +158,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-24T16:52:02Z",
-        "age_hours": 9.871488749166666,
+        "last_run_at": "2026-12-25T16:52:38Z",
+        "age_hours": 9.686127864722224,
         "sla_hours": 80.0
       },
       "report": {
@@ -170,9 +170,9 @@
         "sla_hours": 80.0,
         "state": "fresh",
         "severity": 0,
-        "reason": "Report is 9.9h old; SLA is 80h.",
-        "report_at": "2026-12-24T16:52:15+00:00",
-        "age_hours": 9.87
+        "reason": "Report is 9.7h old; SLA is 80h.",
+        "report_at": "2026-12-25T16:52:54+00:00",
+        "age_hours": 9.68
       }
     },
     {
@@ -215,9 +215,9 @@
         "state": "stale_run",
         "label": "실행 지연",
         "severity": 2,
-        "reason": "Last run is 3040.4h old; SLA is 80h.",
+        "reason": "Last run is 3064.2h old; SLA is 80h.",
         "last_run_at": "2026-08-20T10:23:13Z",
-        "age_hours": 3040.351766526944,
+        "age_hours": 3064.1764056425,
         "sla_hours": 80.0
       },
       "report": {
@@ -228,9 +228,9 @@
         "sla_hours": 80.0,
         "state": "fresh",
         "severity": 0,
-        "reason": "Report is 9.9h old; SLA is 80h.",
-        "report_at": "2026-12-24T16:52:15+00:00",
-        "age_hours": 9.87
+        "reason": "Report is 9.7h old; SLA is 80h.",
+        "report_at": "2026-12-25T16:52:54+00:00",
+        "age_hours": 9.68
       }
     },
     {
@@ -325,9 +325,9 @@
         "sla_hours": 80.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 5450.7h old; SLA is 80h.",
+        "reason": "Report is 5474.6h old; SLA is 80h.",
         "report_at": "2026-05-12T00:00:00+00:00",
-        "age_hours": 5450.74
+        "age_hours": 5474.56
       }
     },
     {
@@ -372,9 +372,9 @@
         "sla_hours": 30.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 5835.9h old; SLA is 30h.",
+        "reason": "Report is 5859.7h old; SLA is 30h.",
         "report_at": "2026-04-25T22:49:12.281569+00:00",
-        "age_hours": 5835.92
+        "age_hours": 5859.74
       }
     },
     {
@@ -419,9 +419,9 @@
         "sla_hours": 30.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 5883.9h old; SLA is 30h.",
+        "reason": "Report is 5907.7h old; SLA is 30h.",
         "report_at": "2026-04-23T22:51:43.241441+00:00",
-        "age_hours": 5883.88
+        "age_hours": 5907.7
       }
     },
     {
@@ -466,9 +466,9 @@
         "sla_hours": 30.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 5884.0h old; SLA is 30h.",
+        "reason": "Report is 5907.8h old; SLA is 30h.",
         "report_at": "2026-04-23T22:42:56.537873+00:00",
-        "age_hours": 5884.02
+        "age_hours": 5907.85
       }
     },
     {
@@ -513,9 +513,9 @@
         "sla_hours": 30.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 5884.0h old; SLA is 30h.",
+        "reason": "Report is 5907.9h old; SLA is 30h.",
         "report_at": "2026-04-23T22:42:41.632567+00:00",
-        "age_hours": 5884.03
+        "age_hours": 5907.85
       }
     },
     {
@@ -560,9 +560,9 @@
         "sla_hours": 30.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 5883.9h old; SLA is 30h.",
+        "reason": "Report is 5907.7h old; SLA is 30h.",
         "report_at": "2026-04-23T22:51:07.964045+00:00",
-        "age_hours": 5883.89
+        "age_hours": 5907.71
       }
     },
     {
@@ -613,9 +613,9 @@
         "sla_hours": 30.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 5834.7h old; SLA is 30h.",
+        "reason": "Report is 5858.5h old; SLA is 30h.",
         "report_at": "2026-04-26T00:02:05.517021+00:00",
-        "age_hours": 5834.7
+        "age_hours": 5858.53
       },
       "upstream": {
         "ok": false,
@@ -758,9 +758,9 @@
         "sla_hours": 30.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 5020.3h old; SLA is 30h.",
+        "reason": "Report is 5044.2h old; SLA is 30h.",
         "report_at": "2026-05-29T22:23:30.484887+00:00",
-        "age_hours": 5020.35
+        "age_hours": 5044.17
       }
     },
     {
@@ -855,9 +855,9 @@
         "sla_hours": 30.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 5020.1h old; SLA is 30h.",
+        "reason": "Report is 5043.9h old; SLA is 30h.",
         "report_at": "2026-05-29T22:40:21.572380+00:00",
-        "age_hours": 5020.07
+        "age_hours": 5043.89
       }
     },
     {
@@ -955,9 +955,9 @@
         "sla_hours": 30.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 5019.5h old; SLA is 30h.",
+        "reason": "Report is 5043.3h old; SLA is 30h.",
         "report_at": "2026-05-29T23:15:45.529662+00:00",
-        "age_hours": 5019.48
+        "age_hours": 5043.3
       },
       "upstream": {
         "ok": false,
@@ -1293,6 +1293,20 @@
       "cron": "13 22 * * *",
       "runs": [
         {
+          "run_number": 52,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-26T02:20:41Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51883198789"
+        },
+        {
+          "run_number": 51,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T22:42:27Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51859106034"
+        },
+        {
           "run_number": 50,
           "conclusion": "success",
           "status": "completed",
@@ -1326,20 +1340,6 @@
           "status": "completed",
           "created_at": "2026-12-23T02:20:53Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51227136059"
-        },
-        {
-          "run_number": 45,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-22T22:42:27Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51189258142"
-        },
-        {
-          "run_number": 44,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-22T03:20:16Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/50962151421"
         }
       ],
       "ops": {
@@ -1362,8 +1362,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-25T02:34:57Z",
-        "age_hours": 0.1562109713888889,
+        "last_run_at": "2026-12-26T02:20:41Z",
+        "age_hours": 0.2186278647222222,
         "sla_hours": 30.0
       }
     },
@@ -1447,9 +1447,9 @@
         "state": "stale_run",
         "label": "실행 지연",
         "severity": 2,
-        "reason": "Last run is 117.1h old; SLA is 30h.",
+        "reason": "Last run is 141.0h old; SLA is 30h.",
         "last_run_at": "2026-12-20T05:35:58Z",
-        "age_hours": 117.13926652694444,
+        "age_hours": 140.9639056425,
         "sla_hours": 30.0
       }
     },
@@ -1464,6 +1464,13 @@
       },
       "cron": "47 21 * * *",
       "runs": [
+        {
+          "run_number": 131,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-26T01:49:48Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51879871819"
+        },
         {
           "run_number": 130,
           "conclusion": "success",
@@ -1505,13 +1512,6 @@
           "status": "completed",
           "created_at": "2026-12-20T00:06:05Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/50557380232"
-        },
-        {
-          "run_number": 124,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-19T00:54:37Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/50421504075"
         }
       ],
       "ops": {
@@ -1534,8 +1534,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-25T01:54:13Z",
-        "age_hours": 0.8350998602777777,
+        "last_run_at": "2026-12-26T01:49:48Z",
+        "age_hours": 0.7333500869444445,
         "sla_hours": 30.0
       }
     },
@@ -1551,53 +1551,53 @@
       "cron": "7 0 * * *",
       "runs": [
         {
+          "run_number": 167,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-26T00:19:15Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51869886696"
+        },
+        {
+          "run_number": 166,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-26T00:01:20Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51867912576"
+        },
+        {
+          "run_number": 165,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T08:59:50Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51759319923"
+        },
+        {
+          "run_number": 164,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T07:43:02Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51749436493"
+        },
+        {
+          "run_number": 163,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T06:54:15Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51743048540"
+        },
+        {
+          "run_number": 162,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T05:47:46Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51734482281"
+        },
+        {
           "run_number": 161,
           "conclusion": "success",
           "status": "completed",
           "created_at": "2026-12-25T00:18:55Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51692864048"
-        },
-        {
-          "run_number": 160,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-25T00:01:09Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51690545438"
-        },
-        {
-          "run_number": 159,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-24T08:51:38Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51549501173"
-        },
-        {
-          "run_number": 158,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-24T07:29:12Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51536265440"
-        },
-        {
-          "run_number": 157,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-24T06:39:33Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51528540684"
-        },
-        {
-          "run_number": 156,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-24T05:54:47Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51521780760"
-        },
-        {
-          "run_number": 155,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-24T00:19:06Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51471804164"
         }
       ],
       "ops": {
@@ -1620,8 +1620,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-25T00:18:55Z",
-        "age_hours": 2.423433193611111,
+        "last_run_at": "2026-12-26T00:19:15Z",
+        "age_hours": 2.242516753611111,
         "sla_hours": 30.0
       }
     },
@@ -1636,6 +1636,13 @@
       },
       "cron": null,
       "runs": [
+        {
+          "run_number": 31,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T22:42:04Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51859062630"
+        },
         {
           "run_number": 30,
           "conclusion": "success",
@@ -1677,13 +1684,6 @@
           "status": "completed",
           "created_at": "2026-12-19T22:42:00Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/50549292598"
-        },
-        {
-          "run_number": 24,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-18T22:42:04Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/50403829924"
         }
       ],
       "ops": {
@@ -1706,8 +1706,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-24T22:42:00Z",
-        "age_hours": 4.0387109713888885,
+        "last_run_at": "2026-12-25T22:42:04Z",
+        "age_hours": 3.8622389758333333,
         "sla_hours": 30.0
       }
     },
@@ -1723,53 +1723,53 @@
       "cron": "17 22,23,0-12 * * *",
       "runs": [
         {
-          "run_number": 1200,
+          "run_number": 1228,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-25T02:39:05Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51710894785"
+          "created_at": "2026-12-26T02:24:24Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51883602698"
         },
         {
-          "run_number": 1199,
+          "run_number": 1227,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-25T02:38:22Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51710806964"
+          "created_at": "2026-12-26T02:22:27Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51883390422"
         },
         {
-          "run_number": 1198,
+          "run_number": 1226,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-25T02:37:31Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51710699078"
+          "created_at": "2026-12-26T02:21:19Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51883267694"
         },
         {
-          "run_number": 1197,
+          "run_number": 1225,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-25T02:35:35Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51710451316"
+          "created_at": "2026-12-26T00:20:17Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51870002209"
         },
         {
-          "run_number": 1196,
+          "run_number": 1224,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-25T01:53:10Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51705025539"
+          "created_at": "2026-12-26T00:05:53Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51868424900"
         },
         {
-          "run_number": 1195,
+          "run_number": 1223,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-25T01:24:34Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51701395430"
+          "created_at": "2026-12-25T23:50:48Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51866761781"
         },
         {
-          "run_number": 1194,
+          "run_number": 1222,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-25T00:44:11Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51696147621"
+          "created_at": "2026-12-25T23:40:47Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51865670059"
         }
       ],
       "ops": {
@@ -1792,8 +1792,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-25T02:39:05Z",
-        "age_hours": 0.0873220825,
+        "last_run_at": "2026-12-26T02:24:24Z",
+        "age_hours": 0.15668342027777776,
         "sla_hours": 30.0
       }
     },
@@ -1808,6 +1808,34 @@
       },
       "cron": "36 22 * * 1-5",
       "runs": [
+        {
+          "run_number": 189,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T22:42:33Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51859118453"
+        },
+        {
+          "run_number": 188,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T08:05:59Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51752407413"
+        },
+        {
+          "run_number": 187,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T05:56:08Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51735514595"
+        },
+        {
+          "run_number": 186,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T02:44:38Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51711589543"
+        },
         {
           "run_number": 185,
           "conclusion": "success",
@@ -1828,34 +1856,6 @@
           "status": "completed",
           "created_at": "2026-12-24T05:59:11Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51522400320"
-        },
-        {
-          "run_number": 182,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-24T02:54:14Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51495566292"
-        },
-        {
-          "run_number": 181,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-23T22:42:19Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51455822390"
-        },
-        {
-          "run_number": 180,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-23T07:50:39Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51280016301"
-        },
-        {
-          "run_number": 179,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-23T05:57:16Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51260978095"
         }
       ],
       "ops": {
@@ -1878,8 +1878,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-24T22:42:24Z",
-        "age_hours": 4.032044304722222,
+        "last_run_at": "2026-12-25T22:42:33Z",
+        "age_hours": 3.854183420277778,
         "sla_hours": 30.0
       }
     },
@@ -1895,6 +1895,41 @@
       "cron": "4-59/10 * * * *",
       "runs": [
         {
+          "run_number": 88,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T23:58:35Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51867595922"
+        },
+        {
+          "run_number": 87,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T22:42:24Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51859101946"
+        },
+        {
+          "run_number": 86,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T20:12:11Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51841661774"
+        },
+        {
+          "run_number": 85,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T14:43:58Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51801644467"
+        },
+        {
+          "run_number": 84,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T07:09:38Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51745053701"
+        },
+        {
           "run_number": 83,
           "conclusion": "success",
           "status": "completed",
@@ -1907,41 +1942,6 @@
           "status": "completed",
           "created_at": "2026-12-24T22:42:16Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51680253093"
-        },
-        {
-          "run_number": 81,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-24T20:48:04Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51664447251"
-        },
-        {
-          "run_number": 80,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-24T15:29:40Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51615081432"
-        },
-        {
-          "run_number": 79,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-24T07:55:57Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51540435499"
-        },
-        {
-          "run_number": 78,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-24T01:48:09Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51485668809"
-        },
-        {
-          "run_number": 77,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-23T22:42:07Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51455790223"
         }
       ],
       "ops": {
@@ -1964,8 +1964,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-25T00:53:27Z",
-        "age_hours": 1.8478776380555557,
+        "last_run_at": "2026-12-25T23:58:35Z",
+        "age_hours": 2.5869611980555556,
         "sla_hours": 30.0
       }
     },
@@ -2049,9 +2049,9 @@
         "state": "stale_run",
         "label": "실행 지연",
         "severity": 2,
-        "reason": "Last run is 1611.0h old; SLA is 30h.",
+        "reason": "Last run is 1634.9h old; SLA is 30h.",
         "last_run_at": "2026-10-18T23:42:06Z",
-        "age_hours": 1611.0370443047223,
+        "age_hours": 1634.8616834202778,
         "sla_hours": 30.0
       }
     },
@@ -2066,6 +2066,13 @@
       },
       "cron": "52 21 * * *",
       "runs": [
+        {
+          "run_number": 112,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-26T01:51:23Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51880047253"
+        },
         {
           "run_number": 111,
           "conclusion": "success",
@@ -2107,13 +2114,6 @@
           "status": "completed",
           "created_at": "2026-12-20T00:10:29Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/50557789565"
-        },
-        {
-          "run_number": 105,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-19T00:55:06Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/50421562106"
         }
       ],
       "ops": {
@@ -2136,8 +2136,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-25T01:55:50Z",
-        "age_hours": 0.8081554158333333,
+        "last_run_at": "2026-12-26T01:51:23Z",
+        "age_hours": 0.7069611980555556,
         "sla_hours": 30.0
       }
     },
@@ -2179,9 +2179,9 @@
         "state": "stale_run",
         "label": "실행 지연",
         "severity": 2,
-        "reason": "Last run is 2613.9h old; SLA is 30h.",
+        "reason": "Last run is 2637.7h old; SLA is 30h.",
         "last_run_at": "2026-09-07T04:51:31Z",
-        "age_hours": 2613.880099860278,
+        "age_hours": 2637.704738975833,
         "sla_hours": 30.0
       }
     },
@@ -2225,7 +2225,7 @@
         "severity": 3,
         "reason": "Last run concluded with failure.",
         "last_run_at": "2026-09-28T23:24:24Z",
-        "age_hours": 2091.3320443047223
+        "age_hours": 2115.1566834202777
       }
     },
     {
@@ -2239,6 +2239,20 @@
       },
       "cron": "10 22 * * *",
       "runs": [
+        {
+          "run_number": 148,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-26T02:15:26Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51882613670"
+        },
+        {
+          "run_number": 147,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T22:42:37Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51859126445"
+        },
         {
           "run_number": 146,
           "conclusion": "success",
@@ -2273,20 +2287,6 @@
           "status": "completed",
           "created_at": "2026-12-23T02:12:16Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51225720622"
-        },
-        {
-          "run_number": 141,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-22T22:42:37Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51189290291"
-        },
-        {
-          "run_number": 140,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-22T03:17:21Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/50961708062"
         }
       ],
       "ops": {
@@ -2309,8 +2309,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-25T02:28:16Z",
-        "age_hours": 0.26759986027777777,
+        "last_run_at": "2026-12-26T02:15:26Z",
+        "age_hours": 0.3061278647222222,
         "sla_hours": 30.0
       }
     },
@@ -2325,6 +2325,20 @@
       },
       "cron": "43 21,3,9 * * *",
       "runs": [
+        {
+          "run_number": 289,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-26T01:46:09Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51879490760"
+        },
+        {
+          "run_number": 288,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T11:06:12Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51775151687"
+        },
         {
           "run_number": 287,
           "conclusion": "success",
@@ -2359,20 +2373,6 @@
           "status": "completed",
           "created_at": "2026-12-23T01:45:27Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51221424571"
-        },
-        {
-          "run_number": 282,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-22T10:47:59Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51038032817"
-        },
-        {
-          "run_number": 281,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-22T02:52:02Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/50957868692"
         }
       ],
       "ops": {
@@ -2395,8 +2395,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-25T01:50:19Z",
-        "age_hours": 0.9000998602777778,
+        "last_run_at": "2026-12-26T01:46:09Z",
+        "age_hours": 0.7941834202777778,
         "sla_hours": 30.0
       }
     },
@@ -2565,7 +2565,7 @@
         "severity": 0,
         "reason": "Workflow is active and recent.",
         "last_run_at": "2026-12-25T02:37:30Z",
-        "age_hours": 0.11371097138888889,
+        "age_hours": 23.938350086944443,
         "sla_hours": 30.0
       }
     },
@@ -2649,9 +2649,9 @@
         "state": "stale_run",
         "label": "실행 지연",
         "severity": 2,
-        "reason": "Last run is 117.0h old; SLA is 30h.",
+        "reason": "Last run is 140.8h old; SLA is 30h.",
         "last_run_at": "2026-12-20T05:43:17Z",
-        "age_hours": 117.0173220825,
+        "age_hours": 140.84196119805554,
         "sla_hours": 30.0
       }
     },
@@ -2750,6 +2750,20 @@
       "cron": "46 22 * * *",
       "runs": [
         {
+          "run_number": 165,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T22:42:35Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51859122576"
+        },
+        {
+          "run_number": 164,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T02:45:52Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51711752378"
+        },
+        {
           "run_number": 163,
           "conclusion": "success",
           "status": "completed",
@@ -2783,20 +2797,6 @@
           "status": "completed",
           "created_at": "2026-12-22T22:42:35Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51189283656"
-        },
-        {
-          "run_number": 158,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-22T03:30:52Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/50963741444"
-        },
-        {
-          "run_number": 157,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-21T22:42:41Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/50917215276"
         }
       ],
       "ops": {
@@ -2819,8 +2819,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-24T22:42:26Z",
-        "age_hours": 4.031488749166667,
+        "last_run_at": "2026-12-25T22:42:35Z",
+        "age_hours": 3.853627864722222,
         "sla_hours": 30.0
       }
     },
@@ -2919,53 +2919,53 @@
       "cron": "17,47 0-12,22-23 * * *",
       "runs": [
         {
-          "run_number": 1884,
+          "run_number": 1916,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-25T02:30:24Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51709777097"
+          "created_at": "2026-12-26T02:17:30Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51882844933"
         },
         {
-          "run_number": 1883,
+          "run_number": 1915,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-25T02:08:09Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51706928492"
+          "created_at": "2026-12-26T02:08:09Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51881829534"
         },
         {
-          "run_number": 1882,
+          "run_number": 1914,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-25T01:25:08Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51701470080"
+          "created_at": "2026-12-26T01:17:07Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51876346486"
         },
         {
-          "run_number": 1881,
+          "run_number": 1913,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-25T01:08:05Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51699232376"
+          "created_at": "2026-12-26T01:08:05Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51875327869"
         },
         {
-          "run_number": 1880,
+          "run_number": 1912,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-25T00:38:14Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51695368580"
+          "created_at": "2026-12-26T00:38:13Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51871998203"
         },
         {
-          "run_number": 1879,
+          "run_number": 1911,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-25T00:08:06Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51691456961"
+          "created_at": "2026-12-26T00:08:16Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51868689649"
         },
         {
-          "run_number": 1878,
+          "run_number": 1910,
           "conclusion": "success",
           "status": "completed",
-          "created_at": "2026-12-24T23:38:15Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51687668343"
+          "created_at": "2026-12-25T23:38:09Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51865382714"
         }
       ],
       "ops": {
@@ -2988,8 +2988,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-25T02:30:24Z",
-        "age_hours": 0.23204430472222223,
+        "last_run_at": "2026-12-26T02:17:30Z",
+        "age_hours": 0.27168342027777775,
         "sla_hours": 30.0
       }
     },
@@ -3004,6 +3004,20 @@
       },
       "cron": "0 23 * * 0",
       "runs": [
+        {
+          "run_number": 27,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T06:21:38Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51738804208"
+        },
+        {
+          "run_number": 26,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T06:07:03Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51736892528"
+        },
         {
           "run_number": 25,
           "conclusion": "success",
@@ -3038,20 +3052,6 @@
           "status": "completed",
           "created_at": "2026-11-23T03:35:57Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/45106922298"
-        },
-        {
-          "run_number": 20,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-11-16T02:37:51Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/43793340052"
-        },
-        {
-          "run_number": 19,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-11-09T02:29:21Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/42551213086"
         }
       ],
       "ops": {
@@ -3070,12 +3070,12 @@
         "workflow_path": ".github/workflows/physical-ai-cycle.yml"
       },
       "health": {
-        "state": "stale_run",
-        "label": "실행 지연",
-        "severity": 2,
-        "reason": "Last run is 96.8h old; SLA is 30h.",
-        "last_run_at": "2026-12-21T01:54:49Z",
-        "age_hours": 96.82509986027777,
+        "state": "ok",
+        "label": "정상",
+        "severity": 0,
+        "reason": "Workflow is active and recent.",
+        "last_run_at": "2026-12-25T06:21:38Z",
+        "age_hours": 20.202794531388886,
         "sla_hours": 30.0
       }
     },
@@ -3090,6 +3090,20 @@
       },
       "cron": "19 22 * * *",
       "runs": [
+        {
+          "run_number": 29,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-26T02:23:42Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51883527129"
+        },
+        {
+          "run_number": 28,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T22:42:29Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51859110050"
+        },
         {
           "run_number": 27,
           "conclusion": "success",
@@ -3124,20 +3138,6 @@
           "status": "completed",
           "created_at": "2026-12-23T02:32:50Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51229092953"
-        },
-        {
-          "run_number": 22,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-22T22:42:29Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51189264253"
-        },
-        {
-          "run_number": 21,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-22T03:22:24Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/50962477091"
         }
       ],
       "ops": {
@@ -3160,8 +3160,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-25T02:38:25Z",
-        "age_hours": 0.09843319361111111,
+        "last_run_at": "2026-12-26T02:23:42Z",
+        "age_hours": 0.16835008694444442,
         "sla_hours": 30.0
       }
     },
@@ -3176,6 +3176,27 @@
       },
       "cron": "53 22 * * *",
       "runs": [
+        {
+          "run_number": 99,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T23:07:13Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51861893610"
+        },
+        {
+          "run_number": 98,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T22:42:23Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51859099667"
+        },
+        {
+          "run_number": 97,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T02:47:21Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51711937420"
+        },
         {
           "run_number": 96,
           "conclusion": "success",
@@ -3203,27 +3224,6 @@
           "status": "completed",
           "created_at": "2026-12-23T23:06:26Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51459973292"
-        },
-        {
-          "run_number": 92,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-23T22:42:06Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51455786622"
-        },
-        {
-          "run_number": 91,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-23T02:57:27Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51232982813"
-        },
-        {
-          "run_number": 90,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-23T02:04:35Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51224471130"
         }
       ],
       "ops": {
@@ -3246,8 +3246,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-24T23:03:17Z",
-        "age_hours": 3.6839887491666663,
+        "last_run_at": "2026-12-25T23:07:13Z",
+        "age_hours": 3.443072309166667,
         "sla_hours": 30.0
       }
     },
@@ -3262,6 +3262,34 @@
       },
       "cron": "48 22 * * *",
       "runs": [
+        {
+          "run_number": 257,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T22:42:31Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51859114129"
+        },
+        {
+          "run_number": 256,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T08:06:59Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51752539304"
+        },
+        {
+          "run_number": 255,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T05:53:42Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51735214579"
+        },
+        {
+          "run_number": 254,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-25T02:45:27Z",
+          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51711695919"
+        },
         {
           "run_number": 253,
           "conclusion": "success",
@@ -3282,34 +3310,6 @@
           "status": "completed",
           "created_at": "2026-12-24T05:57:26Z",
           "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51522158466"
-        },
-        {
-          "run_number": 250,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-24T02:55:07Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51495694832"
-        },
-        {
-          "run_number": 249,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-23T22:42:16Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51455816298"
-        },
-        {
-          "run_number": 248,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-23T07:51:33Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51280171170"
-        },
-        {
-          "run_number": 247,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-23T05:54:08Z",
-          "html_url": "https://github.com/jinhae8971/korea-etf-calmar/actions/runs/51260496413"
         }
       ],
       "ops": {
@@ -3332,8 +3332,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-24T22:42:22Z",
-        "age_hours": 4.032599860277777,
+        "last_run_at": "2026-12-25T22:42:31Z",
+        "age_hours": 3.8547389758333335,
         "sla_hours": 30.0
       }
     },
@@ -3502,9 +3502,9 @@
         "state": "stale_run",
         "label": "실행 지연",
         "severity": 2,
-        "reason": "Last run is 1610.9h old; SLA is 30h.",
+        "reason": "Last run is 1634.7h old; SLA is 30h.",
         "last_run_at": "2026-10-18T23:51:52Z",
-        "age_hours": 1610.8742665269447,
+        "age_hours": 1634.6989056425,
         "sla_hours": 30.0
       },
       "report": {
@@ -3515,9 +3515,9 @@
         "sla_hours": 30.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 1610.9h old; SLA is 30h.",
+        "reason": "Report is 1634.7h old; SLA is 30h.",
         "report_at": "2026-10-18T23:52:22.109520+00:00",
-        "age_hours": 1610.87
+        "age_hours": 1634.69
       }
     },
     {
@@ -3612,9 +3612,9 @@
         "sla_hours": 30.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 1947.1h old; SLA is 30h.",
+        "reason": "Report is 1970.9h old; SLA is 30h.",
         "report_at": "2026-10-04T23:37:38.512848+00:00",
-        "age_hours": 1947.11
+        "age_hours": 1970.94
       }
     },
     {
@@ -3709,9 +3709,9 @@
         "sla_hours": 30.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 1968.9h old; SLA is 30h.",
+        "reason": "Report is 1992.7h old; SLA is 30h.",
         "report_at": "2026-10-04T01:52:55.954611+00:00",
-        "age_hours": 1968.86
+        "age_hours": 1992.68
       }
     },
     {
@@ -3806,9 +3806,9 @@
         "sla_hours": 80.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 4730.7h old; SLA is 80h.",
+        "reason": "Report is 4754.6h old; SLA is 80h.",
         "report_at": "2026-06-11T00:00:00+00:00",
-        "age_hours": 4730.74
+        "age_hours": 4754.56
       }
     },
     {
@@ -3868,9 +3868,9 @@
         "sla_hours": 80.0,
         "state": "stale",
         "severity": 2,
-        "reason": "Report is 4730.7h old; SLA is 80h.",
+        "reason": "Report is 4754.6h old; SLA is 80h.",
         "report_at": "2026-06-11T00:00:00+00:00",
-        "age_hours": 4730.74
+        "age_hours": 4754.56
       }
     },
     {
@@ -3955,7 +3955,7 @@
         "severity": 3,
         "reason": "Last run concluded with failure.",
         "last_run_at": "2026-10-23T01:21:52Z",
-        "age_hours": 1513.3742665269447
+        "age_hours": 1537.1989056425
       }
     },
     {
@@ -3969,6 +3969,13 @@
       },
       "cron": "30 22 * * *",
       "runs": [
+        {
+          "run_number": 176,
+          "conclusion": "success",
+          "status": "completed",
+          "created_at": "2026-12-26T02:27:41Z",
+          "html_url": "https://github.com/jinhae8971/market-event-tracker/actions/runs/51883955421"
+        },
         {
           "run_number": 175,
           "conclusion": "success",
@@ -4010,13 +4017,6 @@
           "status": "completed",
           "created_at": "2026-12-20T01:14:00Z",
           "html_url": "https://github.com/jinhae8971/market-event-tracker/actions/runs/50563723337"
-        },
-        {
-          "run_number": 169,
-          "conclusion": "success",
-          "status": "completed",
-          "created_at": "2026-12-19T01:27:45Z",
-          "html_url": "https://github.com/jinhae8971/market-event-tracker/actions/runs/50425355206"
         }
       ],
       "ops": {
@@ -4039,8 +4039,8 @@
         "label": "정상",
         "severity": 0,
         "reason": "Workflow is active and recent.",
-        "last_run_at": "2026-12-25T02:40:16Z",
-        "age_hours": 0.06759986027777778,
+        "last_run_at": "2026-12-26T02:27:41Z",
+        "age_hours": 0.10196119805555556,
         "sla_hours": 720.0
       }
     },
@@ -4738,9 +4738,9 @@
       "role": "producer",
       "expected_state": "active",
       "workflow_state": "active",
-      "health_state": "stale_run",
-      "health_label": "실행 지연",
-      "severity": 2,
+      "health_state": "ok",
+      "health_label": "정상",
+      "severity": 0,
       "report_state": null,
       "upstream_ok": null
     },
@@ -4936,9 +4936,9 @@
       "sla_hours": 80.0,
       "state": "fresh",
       "severity": 0,
-      "reason": "Report is 9.9h old; SLA is 80h.",
-      "report_at": "2026-12-24T16:52:15+00:00",
-      "age_hours": 9.867877638055555
+      "reason": "Report is 9.7h old; SLA is 80h.",
+      "report_at": "2026-12-25T16:52:54+00:00",
+      "age_hours": 9.681683420277778
     },
     "korean-stock-agent/242830429": {
       "key": "korean-stock-agent/242830429",
@@ -4948,9 +4948,9 @@
       "sla_hours": 80.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 5450.7h old; SLA is 80h.",
+      "reason": "Report is 5474.6h old; SLA is 80h.",
       "report_at": "2026-05-12T00:00:00+00:00",
-      "age_hours": 5450.738710971389
+      "age_hours": 5474.563350086944
     },
     "crypto-research-agent/latest": {
       "key": "crypto-research-agent/latest",
@@ -4960,9 +4960,9 @@
       "sla_hours": 30.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 5835.9h old; SLA is 30h.",
+      "reason": "Report is 5859.7h old; SLA is 30h.",
       "report_at": "2026-04-25T22:49:12.281569+00:00",
-      "age_hours": 5835.918632757777
+      "age_hours": 5859.7432718733335
     },
     "kospi-research-agent/latest": {
       "key": "kospi-research-agent/latest",
@@ -4972,9 +4972,9 @@
       "sla_hours": 30.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 5883.9h old; SLA is 30h.",
+      "reason": "Report is 5907.7h old; SLA is 30h.",
       "report_at": "2026-04-23T22:51:43.241441+00:00",
-      "age_hours": 5883.87669946
+      "age_hours": 5907.701338575556
     },
     "sp500-research-agent/latest": {
       "key": "sp500-research-agent/latest",
@@ -4984,9 +4984,9 @@
       "sla_hours": 30.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 5884.0h old; SLA is 30h.",
+      "reason": "Report is 5907.8h old; SLA is 30h.",
       "report_at": "2026-04-23T22:42:56.537873+00:00",
-      "age_hours": 5884.023006006667
+      "age_hours": 5907.847645122222
     },
     "nasdaq-research-agent/latest": {
       "key": "nasdaq-research-agent/latest",
@@ -4996,9 +4996,9 @@
       "sla_hours": 30.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 5884.0h old; SLA is 30h.",
+      "reason": "Report is 5907.9h old; SLA is 30h.",
       "report_at": "2026-04-23T22:42:41.632567+00:00",
-      "age_hours": 5884.027146369444
+      "age_hours": 5907.851785485001
     },
     "dow30-research-agent/latest": {
       "key": "dow30-research-agent/latest",
@@ -5008,9 +5008,9 @@
       "sla_hours": 30.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 5883.9h old; SLA is 30h.",
+      "reason": "Report is 5907.7h old; SLA is 30h.",
       "report_at": "2026-04-23T22:51:07.964045+00:00",
-      "age_hours": 5883.886498736667
+      "age_hours": 5907.711137852221
     },
     "global-market-orchestrator/latest": {
       "key": "global-market-orchestrator/latest",
@@ -5020,9 +5020,9 @@
       "sla_hours": 30.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 5834.7h old; SLA is 30h.",
+      "reason": "Report is 5858.5h old; SLA is 30h.",
       "report_at": "2026-04-26T00:02:05.517021+00:00",
-      "age_hours": 5834.703845132222
+      "age_hours": 5858.528484247778
     },
     "crypto-cycle-intelligence/latest": {
       "key": "crypto-cycle-intelligence/latest",
@@ -5032,9 +5032,9 @@
       "sla_hours": 30.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 5020.3h old; SLA is 30h.",
+      "reason": "Report is 5044.2h old; SLA is 30h.",
       "report_at": "2026-05-29T22:23:30.484887+00:00",
-      "age_hours": 5020.346909613889
+      "age_hours": 5044.171548729445
     },
     "ai-semi-cycle-intelligence/latest": {
       "key": "ai-semi-cycle-intelligence/latest",
@@ -5044,9 +5044,9 @@
       "sla_hours": 30.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 5020.1h old; SLA is 30h.",
+      "reason": "Report is 5043.9h old; SLA is 30h.",
       "report_at": "2026-05-29T22:40:21.572380+00:00",
-      "age_hours": 5020.066051976944
+      "age_hours": 5043.8906910925
     },
     "cycle-intelligence-hub/latest": {
       "key": "cycle-intelligence-hub/latest",
@@ -5056,9 +5056,9 @@
       "sla_hours": 30.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 5019.5h old; SLA is 30h.",
+      "reason": "Report is 5043.3h old; SLA is 30h.",
       "report_at": "2026-05-29T23:15:45.529662+00:00",
-      "age_hours": 5019.476063843056
+      "age_hours": 5043.300702958611
     },
     "leading-stocks-calendar/daily": {
       "key": "leading-stocks-calendar/daily",
@@ -5080,9 +5080,9 @@
       "sla_hours": 30.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 1610.9h old; SLA is 30h.",
+      "reason": "Report is 1634.7h old; SLA is 30h.",
       "report_at": "2026-10-18T23:52:22.109520+00:00",
-      "age_hours": 1610.8659027713888
+      "age_hours": 1634.6905418869444
     },
     "hyperliquid-kr-brief/latest": {
       "key": "hyperliquid-kr-brief/latest",
@@ -5092,9 +5092,9 @@
       "sla_hours": 30.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 1947.1h old; SLA is 30h.",
+      "reason": "Report is 1970.9h old; SLA is 30h.",
       "report_at": "2026-10-04T23:37:38.512848+00:00",
-      "age_hours": 1947.111346291389
+      "age_hours": 1970.9359854069446
     },
     "market-peak-signals/latest": {
       "key": "market-peak-signals/latest",
@@ -5104,9 +5104,9 @@
       "sla_hours": 30.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 1968.9h old; SLA is 30h.",
+      "reason": "Report is 1992.7h old; SLA is 30h.",
       "report_at": "2026-10-04T01:52:55.954611+00:00",
-      "age_hours": 1968.8565013572222
+      "age_hours": 1992.6811404727778
     },
     "kospi-putcall-monitor/latest": {
       "key": "kospi-putcall-monitor/latest",
@@ -5116,9 +5116,9 @@
       "sla_hours": 80.0,
       "state": "stale",
       "severity": 2,
-      "reason": "Report is 4730.7h old; SLA is 80h.",
+      "reason": "Report is 4754.6h old; SLA is 80h.",
       "report_at": "2026-06-11T00:00:00+00:00",
-      "age_hours": 4730.738710971389
+      "age_hours": 4754.563350086944
     }
   }
 }
